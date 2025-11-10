@@ -1,0 +1,82 @@
+/* General app layout */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f6f8fa;
+  margin: 0;
+  padding: 2rem;
+  display: flex;
+  justify-content: center;
+}
+
+h1 {
+  text-align: center;
+  color: #222;
+  margin-bottom: 1.5rem;
+}
+
+/* Main container */
+#root {
+  width: 100%;
+  max-width: 900px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+  padding: 2rem;
+}
+
+/* Add button */
+button {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 0.6rem 1.2rem;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.1s ease;
+  display: block;
+  margin: 0 auto 1.5rem auto;
+}
+
+button:hover {
+  background-color: #0069d9;
+  transform: scale(1.03);
+}
+
+/* Table styling */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+th, td {
+  border: 1px solid #e0e0e0;
+  padding: 0.8rem 1rem;
+  font-size: 1rem;
+}
+
+th {
+  background-color: #f1f3f6;
+  color: #333;
+}
+
+tr:nth-child(even) {
+  background-color: #fafafa;
+}
+
+tr:hover {
+  background-color: #f5f9ff;
+  transition: background 0.2s ease;
+}
+
+/* Make it responsive */
+@media (max-width: 600px) {
+  table, th, td {
+    font-size: 0.9rem;
+  }
+
+  #root {
+    padding: 1rem;
+  }
+}
